@@ -90,7 +90,7 @@ GEM
     crass (1.0.9)
     date (3.7.0)
     drb (2.3.0)
-    erb (6.0.7)
+    erb (6.1.0)
     erubi (1.13.1)
     execjs (2.10.2)
       json (>= 2)
