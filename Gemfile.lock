@@ -89,7 +89,7 @@ GEM
     connection_pool (3.0.3)
     crass (1.0.10)
     date (3.7.1)
-    drb (2.3.0)
+    drb (2.3.2)
     erb (6.1.0)
     erubi (1.13.1)
     execjs (2.10.2)
